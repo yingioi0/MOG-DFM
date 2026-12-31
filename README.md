@@ -24,33 +24,21 @@ Keep the included `weights/` and `trainning_data/` directories in the repository
 1. Clone the repository and enter the project directory:
 
 ```bash
-git clone <repository-url>
-cd <repository-directory>
+git clone https://github.com/yingioi0/MOG-DFM
+cd model
 ```
 
-2. Create and activate a Python environment:
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-```
-
-On Windows, activate the environment with:
-
-```bash
-.venv\Scripts\activate
-```
-
-3. Install the dependencies:
+2. Install the dependencies:
 
 ```bash
 pip install --upgrade pip
 pip install torch numpy pandas transformers scipy scikit-learn matplotlib tqdm torchdiffeq
+pip install -U huggingface_hub
 ```
 
 For GPU use, install the PyTorch build appropriate for your system before running the dependency installation command.
 
-4. Download the ESM-2 model once so that it is available locally:
+3. Download the ESM-2 model once so that it is available locally:
 
 ```bash
 huggingface-cli download facebook/esm2_t12_35M_UR50D
